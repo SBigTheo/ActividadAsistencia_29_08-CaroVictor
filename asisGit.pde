@@ -10,7 +10,7 @@ void setup() {
 }
 
 void draw() {
-   background(0);
+   background(0, 0, 255);
   
   x += vx;
   
@@ -24,5 +24,6 @@ void draw() {
   }
 
 //circulo
+fill(200, 0, 0);
 ellipse(x, y, r*2, r*2);
 }
